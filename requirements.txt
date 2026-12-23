@@ -1,0 +1,4 @@
+Pillow>=11,<14
+rapidocr-onnxruntime==1.4.4
+opencv-python>=4.8,<6
+tkinterdnd2>=0.7,<1
