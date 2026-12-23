@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+build/
+dist/
+/catalog.json
+/dlcs.json
+/DJMAX-Power.spec
